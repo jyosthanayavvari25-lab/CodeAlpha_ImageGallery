@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✨ Creative Image Gallery ✨</h1>
+
+<div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="city">City</button>
+    <button class="filter-btn" data-filter="art">Art</button>
+</div>
+
+<div class="gallery">
+    <img src="https://picsum.photos/id/1015/600/400" data-category="nature">
+    <img src="https://picsum.photos/id/1025/600/400" data-category="nature">
+    <img src="https://picsum.photos/id/1031/600/400" data-category="city">
+    <img src="https://picsum.photos/id/1043/600/400" data-category="city">
+    <img src="https://picsum.photos/id/1057/600/400" data-category="art">
+    <img src="https://picsum.photos/id/1069/600/400" data-category="art">
+    <img src="https://picsum.photos/id/1074/600/400" data-category="nature">
+    <img src="https://picsum.photos/id/1084/600/400" data-category="city">
+    <img src="https://picsum.photos/id/109/600/400" data-category="art">
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <button class="nav prev">&#10094;</button>
+    <img id="lightbox-img">
+    <button class="nav next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
